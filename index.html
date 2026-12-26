@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Inside the Pigment</title>
+<meta name="description" content="A painting of a street at night that you can walk into, until the street turns back into paint.">
+<meta name="theme-color" content="#0b090d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta property="og:title" content="Inside the Pigment">
+<meta property="og:description" content="A painting of a street at night that you can walk into, until the street turns back into paint.">
+<meta property="og:image" content="https://kelleherdanny4-bit.github.io/inside-the-pigment/art/painting.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M5 9 24 4l4 9-3 14-19 2-3-9z' fill='%23d8323c'/%3E%3C/svg%3E">
+  <script type="module" crossorigin src="./assets/index-CXofAkoE.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-JlspoMP6.css">
+</head>
+<body>
+<!-- Shown first, and all that's shown if the page can't run code or draw in 3D. -->
+<img id="still" src="./art/painting.jpg" alt="Painting of a city street at night: yellow buildings on the left, pink and orange on the right, a black cab coming forward with its headlights streaked down a wet road.">
+<canvas id="c" aria-label="The painted street, explorable. Drag to look, tap to go closer." role="img"></canvas>
+
+<section id="intro">
+  <h1>Inside the Pigment</h1>
+  <p id="lead">A painted street you can walk into. Get close to anything and it turns back into paint.</p>
+  <button id="enter" class="smear red" disabled>Step inside</button>
+  <button id="quiet" class="plain" disabled>without sound</button>
+</section>
+<noscript><style>#enter,#quiet,#lead{display:none}#intro{bottom:76px}</style><p class="note">This viewer is blocking the code that opens the street. Open the link in Safari or Chrome to go in.</p></noscript>
+
+<div id="hud" hidden>
+  <div id="scale" role="slider" tabindex="0" aria-label="How close you are" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+    <span>street</span><span>wall</span><span>stroke</span><span>pigment</span>
+    <i id="track"></i><b id="knob"></b>
+  </div>
+  <p id="hint" aria-live="polite"></p>
+  <nav id="nav">
+    <button id="original" class="smear yellow">Original</button>
+    <button id="walk" class="smear teal">Walk</button>
+    <button id="rain" class="plain" aria-pressed="true">Rain</button>
+    <button id="sound" class="plain" aria-pressed="false">Sound</button>
+  </nav>
+</div>
+</body>
+</html>
